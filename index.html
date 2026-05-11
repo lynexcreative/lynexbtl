@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lynexcreative; by BornToLead | Web Designer & Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div id="sidebar" class="sidebar">
+        <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
+        <a href="#home" onclick="closeNav()">Home</a>
+        <a href="#about" onclick="closeNav()">About</a>
+        <a href="#services" onclick="closeNav()">Services</a>
+        <a href="#portfolio" onclick="closeNav()">Portfolio</a>
+        <a href="#contact" onclick="closeNav()">Contact</a>
+    </div>
+
+    <header id="header">
+        <div class="container header-content">
+            <div class="logo"><i class="fas fa-code"></i> Lynexcreative</div>
+            <nav class="desktop-nav">
+                <a href="#home" class="nav-link" id="nav-home">Home</a>
+                <a href="#about" class="nav-link" id="nav-about">About</a>
+                <a href="#services" class="nav-link" id="nav-services">Services</a>
+                <a href="#portfolio" class="nav-link" id="nav-portfolio">Portfolio</a>
+                <a href="#contact" class="nav-link" id="nav-contact">Contact</a>
+            </nav>
+            <div class="header-right">
+                <button id="themeToggle" class="theme-toggle" onclick="toggleTheme()">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="menu-icon" onclick="openNav()">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+            <div id="date-time" class="date-time"></div>
+        </div>
+    </header>
+
+
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-text">
+                <h1 class="animate-text">Web Designer & Developer</h1>
+                <p class="brand-tag">Lynexcreative; by BornToLead</p>
+                <p class="hero-desc">Crafting modern, professional, and attractive digital experiences tailored for your success.</p>
+                <div class="hero-btns">
+                    <a href="#contact" class="btn btn-primary">Hire Me</a>
+                    <a href="#services" class="btn btn-secondary">My Services</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="big gunner.jpeg" alt="Lynexcreative Profile" class="profile-img">
+            </div>
+        </div>
+    </section>
+
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I am a passionate <strong>Web Designer and Developer</strong> dedicated to building high-quality, responsive websites that help businesses and individuals stand out online. With a keen eye for detail and a commitment to excellence, I blend creativity with technical expertise to deliver solutions that are not only visually stunning but also highly functional.</p>
+                    <p>As the lead at <strong>Lynexcreative; by BornToLead</strong>, I believe in the power of digital innovation to drive growth. Whether it's a personal portfolio or a complex web application, I ensure every project is optimized for performance and user experience across all screen sizes.</p>
+                </div>
+                <div class="about-img">
+                    <img src="code2.png" height="500px" alt="Design Workspace">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">What I Do</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-code"></i>
+                    <h3>Web Development</h3>
+                    <p>Building robust, scalable, and fast-loading websites using the latest technologies and best practices.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-paint-brush"></i>
+                    <h3>UI/UX Design</h3>
+                    <p>Creating attractive and intuitive user interfaces that provide a seamless experience for your visitors.</p>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-book"></i>
+                    <h3>Academic Projects</h3>
+                    <p>I provide professional writing services for <strong>undergraduate projects</strong> across any department, ensuring academic excellence.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-card">
+                    <div class="portfolio-image">
+                        <img src="code.png" alt="E-commerce Dashboard">
+                        <div class="portfolio-overlay">
+                            <a href="..." class="portfolio-link" target="_blank">View Project</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>E-commerce Dashboard</h3>
+                        <p>A modern e-commerce platform with analytics and inventory management.</p>
+                    </div>
+                </div>
+                <div class="portfolio-card">
+                    <div class="portfolio-image">
+                        <img src="flower.jpg" alt="Corporate Landing Page">
+                        <div class="portfolio-overlay">
+                            <a href="..." class="portfolio-link" target="_blank">View Project</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Corporate Landing Page</h3>
+                        <p>A professional tech startup landing page with responsive design.</p>
+                    </div>
+                </div>
+                <div class="portfolio-card">
+                    <div class="portfolio-image">
+                        <img src="coding3.jpeg" alt="Artist Portfolio">
+                        <div class="portfolio-overlay">
+                            <a href="designer.html" class="portfolio-link" target="_blank">View Project</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Artist Portfolio</h3>
+                        <p>A creative portfolio website showcasing artwork with vibrant design.</p>
+                    </div>
+                </div>
+                <div class="portfolio-card">
+                    <div class="portfolio-image">
+                        <img src="night.jpg" alt="Fitness Mobile App">
+                        <div class="portfolio-overlay">
+                            <a href="..." class="portfolio-link" target="_blank">View Project</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Fitness Mobile App</h3>
+                        <p>A modern fitness tracking app with health metrics and workout analytics.</p>
+                    </div>
+                </div>
+                <div class="portfolio-card">
+                    <div class="portfolio-image">
+                        <img src="WhatsApp Image 2026-05-09 at 16.12.32 (1).jpeg" alt="Project Management SaaS">
+                        <div class="portfolio-overlay">
+                            <a href="..." class="portfolio-link" target="_blank">View Project</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Project Management SaaS</h3>
+                        <p>A comprehensive SaaS platform for team collaboration and task management.</p>
+                    </div>
+                </div>
+                <div class="portfolio-card">
+                    <div class="portfolio-image">
+                        <img src="hmaburger2.jpg" alt="Restaurant Website">
+                        <div class="portfolio-overlay">
+                            <a href="restoran.html" class="portfolio-link" target="_blank">View Project</a>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Restaurant Website</h3>
+                        <p>An elegant restaurant site with menu showcase and online reservation system.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+     <section id="contact" class="contact reveal">
+            <div class="container">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <div>
+                                <h4>Email</h4>
+                                <p>contact@lynexcreative@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📱</span>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+234 811 017 3913</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">💬</span>
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <p>+234 811 017 3913</p>
+                            </div>
+                        </div>
+                    </div>
+                    <form class="contact-form" id="contactForm">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+             <div class="social-icons">
+                        <a href="https://wa.me/2348110173913" target="_blank" class="social-icon whatsapp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://www.linkedin.com/in/abdulsalam-olamilekan-976344406?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="social-icon linkedin"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-icon twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/lynexcreative?igsh=dzQzdjQyM21mdGw0" class="social-icon instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://vm.tiktok.com/ZS9FVJEdMQ2sN-rv8UY/" class="social-icon tiktok"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://www.facebook.com/profile.php?id=61586668770789" class="social-icon facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="t.me/lynexcreative" class="social-icon telegram"><i class="fab fa-telegram-plane"></i></a>
+                    </div>
+        </section>
+
+
+
+        <!-- <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Contact Details</h3>
+                    <p><i class="fas fa-phone"></i> +234 811 017 3913</p>
+                    <div class="social-icons">
+                        <a href="https://wa.me/2348110173913" target="_blank" class="social-icon whatsapp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="social-icon linkedin"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-icon twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon tiktok"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" class="social-icon facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon telegram"><i class="fab fa-telegram-plane"></i></a>
+                    </div>
+                </div>
+                <div class="contact-image">
+                    <img src="old pics.png" height="500px" width="200px" alt="Coding Background">
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">Lynexcreative</div>
+            <p>&copy; 2026 Lynexcreative; by BornToLead. All Rights Reserved.</p>
+            <div class="footer-socials">
+                <a href="https://www.facebook.com/profile.php?id=61586668770789" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://twitter.com/lynexcreative" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.instagram.com/lynexcreative?igsh=dzQzdjQyM21mdGw0" target="_blank"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        window.addEventListener('DOMContentLoaded', function() {
+            const savedTheme = localStorage.getItem('theme') || 'light';
+            document.documentElement.setAttribute('data-theme', savedTheme);
+            updateThemeIcon(savedTheme);
+        });
+    </script>
+
+
+    <a href="#home" id="backToTop" class="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
